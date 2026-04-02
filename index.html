@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="color-scheme" content="dark" />
+  <title>CinematikInk | AI-Powered Cinematic Storytelling Studio</title>
+  <meta name="description" content="CinematikInk is the AI-powered creative content studio of Divya Prakash — crafting cinematic storytelling experiences, scripts, reels, websites and brand narratives with strategy, emotion and AI." />
+  <meta name="keywords" content="CinematikInk, Divya Prakash, AI creative content studio, cinematic storytelling, AI storytelling, script writing, reels, creative strategy, Mumbai" />
+  <meta property="og:title" content="CinematikInk | AI-Powered Cinematic Storytelling Studio" />
+  <meta property="og:description" content="Where AI meets cinematic storytelling. Premium creative studio website for CinematikInk by Divya Prakash." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://your-domain.example/" />
+  <meta property="og:image" content="assets/hero-generated.jpg" />
+  <meta property="og:site_name" content="CinematikInk" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CinematikInk | AI-Powered Cinematic Storytelling Studio" />
+  <meta name="twitter:description" content="Where AI meets cinematic storytelling." />
+  <meta name="twitter:image" content="assets/hero-generated.jpg" />
+  <link rel="canonical" href="https://your-domain.example/" />
+  <meta name="theme-color" content="#050814" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CinematikInk",
+    "url": "https://your-domain.example/",
+    "logo": "https://your-domain.example/assets/favicon.svg",
+    "description": "AI-powered cinematic storytelling studio led by Divya Prakash.",
+    "founder": {
+      "@type": "Person",
+      "name": "Divya Prakash",
+      "jobTitle": "Founder, AI Creative Strategist"
+    },
+    "email": "cinematikink@gmail.com"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #040813;
+      --bg-soft: #0a1020;
+      --panel: rgba(9, 15, 31, 0.72);
+      --panel-2: rgba(12, 20, 38, 0.84);
+      --line: rgba(112, 209, 255, 0.14);
+      --line-strong: rgba(112, 209, 255, 0.24);
+      --text: #f6f9ff;
+      --muted: #9bb0cf;
+      --cyan: #69f5ff;
+      --blue: #87a0ff;
+      --violet: #c57bff;
+      --gold: #f3d8a5;
+      --shadow: 0 28px 80px rgba(0,0,0,.42);
+      --max: 1240px;
+      --radius: 28px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top left, rgba(105,245,255,.12), transparent 28%),
+        radial-gradient(circle at top right, rgba(197,123,255,.12), transparent 26%),
+        linear-gradient(180deg, #030611 0%, #050814 32%, #070d1a 100%);
+      color: var(--text);
+      font-family: Inter, system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(105,245,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(105,245,255,.03) 1px, transparent 1px);
+      background-size: 34px 34px;
+      mask-image: linear-gradient(180deg, rgba(255,255,255,.65), transparent 90%);
+      pointer-events: none;
+      z-index: -2;
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at center, transparent 35%, rgba(0,0,0,.28) 100%);
+      pointer-events: none;
+      z-index: -1;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .container { width: min(var(--max), calc(100% - 28px)); margin: 0 auto; }
+    .glass {
+      background: linear-gradient(180deg, rgba(9,15,31,.82), rgba(10,18,35,.68));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+    }
+    .section { padding: 28px 0; }
+    .section-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(2rem, 4vw, 3.8rem);
+      letter-spacing: -.03em;
+      margin: 0 0 12px;
+      line-height: .95;
+    }
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #d5f9ff;
+      border: 1px solid rgba(105,245,255,.18);
+      background: rgba(105,245,255,.08);
+      border-radius: 999px;
+      padding: 10px 14px;
+      font-size: .86rem;
+      margin-bottom: 18px;
+    }
+    .section-kicker::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 14px rgba(105,245,255,.85);
+    }
+    .muted { color: var(--muted); line-height: 1.75; }
+    .gradient-text {
+      background: linear-gradient(135deg, #ffffff 0%, var(--cyan) 36%, #e8edff 70%, #e6c5ff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      border-bottom: 1px solid rgba(105,245,255,.08);
+      background: rgba(4,8,19,.72);
+      backdrop-filter: blur(18px);
+    }
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand-mark {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      color: #07111a;
+      background: linear-gradient(135deg, var(--cyan), var(--blue) 58%, var(--violet));
+      box-shadow: 0 16px 34px rgba(105,245,255,.24);
+    }
+    .brand strong { display: block; }
+    .brand span { color: var(--muted); font-size: .82rem; }
+    .nav-links { display: flex; align-items: center; gap: 20px; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      color: #07111a;
+      background: linear-gradient(135deg, var(--cyan), #d4ffff);
+      box-shadow: 0 16px 30px rgba(105,245,255,.22);
+    }
+
+    .hero {
+      padding: 30px 0 12px;
+      position: relative;
+    }
+    .hero-panel {
+      position: relative;
+      overflow: hidden;
+      min-height: 820px;
+      padding: 40px;
+    }
+    .hero-panel::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(105deg, rgba(3,7,16,.94) 0%, rgba(3,7,16,.72) 42%, rgba(3,7,16,.34) 70%, rgba(3,7,16,.8) 100%),
+        url('assets/hero-generated.jpg') center/cover no-repeat;
+      transform: scale(1.02);
+      animation: heroZoom 16s ease-in-out infinite alternate;
+    }
+    .hero-panel::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 14% 18%, rgba(105,245,255,.14), transparent 25%),
+        radial-gradient(circle at 82% 18%, rgba(197,123,255,.14), transparent 22%),
+        linear-gradient(180deg, transparent, rgba(4,8,19,.5));
+      pointer-events: none;
+    }
+    @keyframes heroZoom {
+      from { transform: scale(1.02) translate3d(0,0,0); }
+      to { transform: scale(1.08) translate3d(0,-10px,0); }
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      min-height: 740px;
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 12px 8px 12px 4px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 7vw, 6.4rem);
+      line-height: .89;
+      letter-spacing: -.06em;
+      max-width: 760px;
+    }
+    .hero-lead {
+      margin: 22px 0 0;
+      max-width: 640px;
+      color: #d7e7ff;
+      font-size: 1.08rem;
+      line-height: 1.85;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 22px;
+      border-radius: 16px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--cyan), #d5ffff);
+      color: #07111a;
+      box-shadow: 0 18px 34px rgba(105,245,255,.22);
+    }
+    .btn-secondary {
+      border-color: rgba(255,255,255,.14);
+      background: rgba(8,12,24,.46);
+      color: var(--text);
+    }
+    .hero-aside {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      gap: 16px;
+    }
+    .floating-card {
+      position: relative;
+      overflow: hidden;
+      padding: 22px;
+      min-height: 200px;
+    }
+    .floating-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.04), transparent),
+        radial-gradient(circle at top right, rgba(105,245,255,.12), transparent 30%),
+        radial-gradient(circle at bottom left, rgba(197,123,255,.12), transparent 34%);
+      pointer-events: none;
+    }
+    .label { color: var(--gold); text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; }
+    .floating-card h3 { margin: 10px 0 8px; font-size: 1.3rem; }
+    .floating-card p { margin: 0; color: var(--muted); line-height: 1.7; }
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .metric {
+      padding: 16px 14px;
+      border-radius: 18px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.06);
+    }
+    .metric strong {
+      font-size: 1.4rem;
+      display: block;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .metric span { color: var(--muted); font-size: .86rem; }
+
+    .showreel {
+      display: grid;
+      grid-template-columns: .92fr 1.08fr;
+      gap: 22px;
+      align-items: center;
+    }
+    .showreel-copy, .showreel-visual { padding: 28px; }
+    .showreel-visual { position: relative; overflow: hidden; }
+    .showreel-visual img {
+      width: 100%; height: 100%; object-fit: cover; border-radius: 20px;
+      border: 1px solid rgba(255,255,255,.08);
+      transform: scale(1.02);
+      transition: transform 1.2s ease;
+    }
+    .showreel-visual:hover img { transform: scale(1.06); }
+    .quote-block {
+      margin-top: 18px; padding: 18px 20px; border-left: 2px solid rgba(105,245,255,.28);
+      background: rgba(255,255,255,.03); border-radius: 18px; color: #dce9ff;
+    }
+
+    .services-strip {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .service-card {
+      position: relative;
+      overflow: hidden;
+      min-height: 350px;
+      border-radius: 24px;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      isolation: isolate;
+      transform: translateY(0);
+      transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--line-strong);
+      box-shadow: 0 34px 70px rgba(0,0,0,.5);
+    }
+    .service-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(5,8,20,.15) 0%, rgba(5,8,20,.9) 78%);
+      z-index: 1;
+    }
+    .service-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(transparent 60%, rgba(105,245,255,.10));
+      z-index: 1;
+      pointer-events: none;
+    }
+    .service-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transition: transform .8s ease;
+      filter: saturate(1.04) contrast(1.03);
+    }
+    .service-card:hover .service-bg { transform: scale(1.08); }
+    .service-content {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: end;
+      padding: 24px;
+    }
+    .service-content h3 { margin: 0 0 10px; font-size: 1.35rem; }
+    .service-content p { margin: 0; color: #d4def1; line-height: 1.65; }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1.02fr .98fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    .story-copy, .story-visual { padding: 28px; }
+    .story-visual {
+      position: relative;
+      overflow: hidden;
+      min-height: 420px;
+      display: flex;
+      align-items: end;
+    }
+    .story-visual::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(4,8,18,.1), rgba(4,8,18,.78)),
+        url('assets/impact-generated.jpg') center/cover no-repeat;
+      transform: scale(1.02);
+      transition: transform 1.2s ease;
+    }
+    .story-visual:hover::before { transform: scale(1.07); }
+    .story-visual > div { position: relative; z-index: 1; max-width: 520px; }
+    .list {
+      display: grid;
+      gap: 14px;
+      margin-top: 20px;
+    }
+    .list-item {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 14px;
+      align-items: start;
+      padding: 14px;
+      border-radius: 18px;
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(255,255,255,.05);
+    }
+    .list-item b {
+      width: 42px; height: 42px; border-radius: 14px; display: grid; place-items: center;
+      background: linear-gradient(135deg, rgba(105,245,255,.22), rgba(135,160,255,.18));
+      color: #dcffff;
+    }
+
+    .founder-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .founder-copy, .founder-visual { padding: 28px; }
+    .founder-visual {
+      position: relative;
+      min-height: 430px;
+      overflow: hidden;
+      display: flex;
+      align-items: end;
+    }
+    .founder-visual::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(7,10,18,.15), rgba(7,10,18,.75)),
+        url('assets/founder-signal.svg') center/cover no-repeat;
+      transform: scale(1.03);
+    }
+    .founder-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 72% 34%, rgba(105,245,255,.15), transparent 22%);
+      mix-blend-mode: screen;
+      animation: pulseGlow 5s ease-in-out infinite;
+    }
+    @keyframes pulseGlow {
+      0%,100% { opacity: .45; }
+      50% { opacity: .9; }
+    }
+    .founder-badge {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(4,8,18,.56);
+      color: #eef7ff;
+    }
+
+    .cta-panel {
+      position: relative;
+      overflow: hidden;
+      padding: 40px 34px;
+      text-align: center;
+    }
+    .cta-panel::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(105,245,255,.12), transparent 20%),
+        radial-gradient(circle at 80% 35%, rgba(197,123,255,.14), transparent 24%),
+        linear-gradient(135deg, rgba(255,255,255,.02), rgba(255,255,255,0));
+      animation: drift 12s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+    @keyframes drift {
+      from { transform: translateY(0); }
+      to { transform: translateY(-10px); }
+    }
+
+    footer {
+      padding: 18px 0 44px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255,255,255,.08);
+    }
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity .8s ease, transform .8s ease;
+    }
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1060px) {
+      .hero-grid,
+      .showreel,
+      .story-grid,
+      .founder-grid { grid-template-columns: 1fr; }
+      .services-strip { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .hero-panel { min-height: auto; }
+      .hero-grid { min-height: auto; }
+      .hero-copy { padding-right: 0; }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 720px) {
+      .hero-panel, .showreel-copy, .showreel-visual, .story-copy, .story-visual, .founder-copy, .founder-visual, .cta-panel { padding: 22px; }
+      .services-strip { grid-template-columns: 1fr; }
+      .metric-grid { grid-template-columns: 1fr; }
+      .hero { padding-top: 18px; }
+      h1 { font-size: clamp(2.7rem, 16vw, 4.2rem); }
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-wrap">
+    <div class="container">
+      <nav>
+        <a class="brand" href="#top" aria-label="CinematikInk home">
+          <div class="brand-mark">CI</div>
+          <div>
+            <strong>CinematikInk</strong>
+            <span>AI-powered cinematic storytelling studio</span>
+          </div>
+        </a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#difference">Why Us</a>
+          <a href="#founder">Founder</a>
+        </div>
+        <a class="nav-cta" href="mailto:cinematikink@gmail.com">Contact Studio</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="container">
+        <div class="hero-panel glass">
+          <div class="hero-grid">
+            <div class="hero-copy" data-reveal>
+              <div>
+                <div class="section-kicker">AI first. Story always.</div>
+                <h1>Where AI Meets <span class="gradient-text">Cinematic Storytelling</span></h1>
+                <p class="hero-lead">We transform ideas into powerful cinematic experiences using the intelligence of AI and the depth of human storytelling. This is not generic content creation. This is narrative design with vision, atmosphere and impact.</p>
+                <div class="hero-actions">
+                  <a class="btn btn-primary" href="mailto:cinematikink@gmail.com">Start Your Story</a>
+                  <a class="btn btn-secondary" href="#services">Explore Capabilities</a>
+                </div>
+              </div>
+
+              <div class="metric-grid">
+                <div class="metric"><strong>AI + Art</strong><span>Technology that amplifies creative direction</span></div>
+                <div class="metric"><strong>Story Logic</strong><span>Scripts, reels, websites and decks designed with narrative clarity</span></div>
+                <div class="metric"><strong>Premium Feel</strong><span>Brand experiences shaped to look cinematic and memorable</span></div>
+              </div>
+            </div>
+
+            <div class="hero-aside" data-reveal>
+              <div class="floating-card glass">
+                <div class="label">Studio Positioning</div>
+                <h3>We do not build AI engines. We use AI to create stories that feel cinematic.</h3>
+                <p>That distinction makes the brand clear, premium and trustworthy. AI is our tool. Storytelling is our identity.</p>
+              </div>
+              <div class="floating-card glass">
+                <div class="label">Capability Signal</div>
+                <h3>Scripts. Reels. Websites. Presentations. Narrative systems.</h3>
+                <p>Every deliverable is shaped to make a visitor feel one thing immediately: this studio understands how ideas should be experienced.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="showreel">
+          <div class="showreel-copy glass" data-reveal>
+            <div class="section-kicker">About the studio</div>
+            <h2 class="section-title">This is not a content studio. <span class="gradient-text">This is a storytelling system.</span></h2>
+            <p class="muted">At CinematikInk, we believe every idea deserves to be experienced, not just posted. We combine strategy, storytelling and AI to shape output that looks premium, feels intentional and leaves an emotional aftertaste.</p>
+            <div class="quote-block">We do not follow trends. We design narratives. We do not just produce content. We craft cinematic experiences.</div>
+          </div>
+          <div class="showreel-visual glass" data-reveal>
+            <img src="assets/about-generated.jpg" alt="Cinematic desk with script pages and creative tools" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div data-reveal>
+          <div class="section-kicker">What we create</div>
+          <h2 class="section-title">Premium creative outputs, <span class="gradient-text">built like scenes.</span></h2>
+          <p class="muted">Everything we build is designed to feel cinematic, intentional and capable. The interface should impress. The words should convert. The story should stay.</p>
+        </div>
+
+        <div class="services-strip" data-reveal>
+          <article class="service-card">
+            <div class="service-bg" style="background-image: url('assets/hero-generated.jpg');"></div>
+            <div class="service-content">
+              <h3>AI Cinematic Content</h3>
+              <p>Visual storytelling pieces, branded narratives and premium concept-led content powered by AI and guided by creative direction.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-bg" style="background-image: url('assets/about-generated.jpg');"></div>
+            <div class="service-content">
+              <h3>Script & Story Development</h3>
+              <p>Reels, films, presentations and content frameworks crafted with structure, emotion and clarity from the first line onward.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-bg" style="background-image: url('assets/services-generated.jpg');"></div>
+            <div class="service-content">
+              <h3>Social Storytelling</h3>
+              <p>We do not create random posts. We shape stories that build identity, audience connection and stronger recall over time.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-bg" style="background-image: url('assets/pipeline-frame.svg');"></div>
+            <div class="service-content">
+              <h3>Creative Strategy</h3>
+              <p>Positioning, narrative architecture and communication systems that help brands and creators feel sharper, bigger and more credible.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="difference" class="section">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-copy glass" data-reveal>
+            <div class="section-kicker">Why CinematikInk feels different</div>
+            <h2 class="section-title">Because we treat content as an <span class="gradient-text">experience.</span></h2>
+            <p class="muted">AI is not our product. It is our tool. Storytelling is not our service. It is our foundation. That is why the work feels richer, more cinematic and more persuasive from the first impression.</p>
+            <div class="list">
+              <div class="list-item"><b>01</b><div><strong>Creative thinking</strong><br><span class="muted">Ideas are shaped with mood, rhythm, structure and visual intention.</span></div></div>
+              <div class="list-item"><b>02</b><div><strong>Technology</strong><br><span class="muted">AI accelerates quality, ideation, speed and premium presentation.</span></div></div>
+              <div class="list-item"><b>03</b><div><strong>Human psychology</strong><br><span class="muted">Stories are designed to connect, not just to fill a screen.</span></div></div>
+            </div>
+          </div>
+          <div class="story-visual glass" data-reveal>
+            <div>
+              <div class="section-kicker">Impact layer</div>
+              <h3 style="margin:0 0 10px;font-size:1.9rem;">Not just attention. <span class="gradient-text">Impact.</span></h3>
+              <p class="muted" style="color:#d8e7ff;">The website itself should act like a trailer of capability — premium, intentional and impossible to confuse with a generic agency profile.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="founder" class="section">
+      <div class="container">
+        <div class="founder-grid">
+          <div class="founder-copy glass" data-reveal>
+            <div class="section-kicker">The mind behind the studio</div>
+            <h2 class="section-title">Divya Prakash — <span class="gradient-text">AI Creative Strategist</span></h2>
+            <p class="muted">I built CinematikInk with one belief: if an idea matters, its storytelling should feel cinematic. My journey sits at the intersection of technology, narrative design and creative instinct. That combination shapes every project into something clearer, stronger and more memorable.</p>
+            <div class="quote-block">I do not use AI to replace creativity. I use it to elevate storytelling.</div>
+          </div>
+          <div class="founder-visual glass" data-reveal>
+            <div class="founder-badge">Founder-led studio · Strategy · Story · AI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-panel glass" data-reveal>
+          <div class="section-kicker">Final frame</div>
+          <h2 class="section-title">If your idea deserves to be seen, it deserves to feel <span class="gradient-text">cinematic.</span></h2>
+          <p class="muted" style="max-width:760px;margin:0 auto 26px;">We build story-led digital experiences that make visitors feel they have found the right creative mind. Premium presentation. Clear positioning. Strong capability signal.</p>
+          <a class="btn btn-primary" href="mailto:cinematikink@gmail.com">Let’s Build Something Unforgettable</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>© <span id="year"></span> CinematikInk · AI-powered cinematic storytelling studio</div>
+      <div><a href="mailto:cinematikink@gmail.com">cinematikink@gmail.com</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('[data-reveal]').forEach(el => observer.observe(el));
+
+    const hero = document.querySelector('.hero-panel');
+    window.addEventListener('mousemove', (e) => {
+      const x = (e.clientX / window.innerWidth - 0.5) * 8;
+      const y = (e.clientY / window.innerHeight - 0.5) * 8;
+      hero.style.transform = `perspective(1200px) rotateY(${x * 0.15}deg) rotateX(${y * -0.15}deg)`;
+    });
+    window.addEventListener('mouseleave', () => {
+      hero.style.transform = 'perspective(1200px) rotateY(0deg) rotateX(0deg)';
+    });
+  </script>
+</body>
+</html>
